@@ -1,1 +1,0 @@
-from lesson3.homework import homework
